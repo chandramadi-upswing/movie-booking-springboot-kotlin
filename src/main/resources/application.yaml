@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: movie-booking
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/movie_db
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
