@@ -17,26 +17,31 @@ public class TheatreController {
         this.theatreService = theatreService;
     }
 
+    // create a theatre
     @PostMapping
     public Theatre createTheatre(@RequestBody Theatre theatre) {
         return theatreService.createTheatre(theatre);
     }
 
+    // Get all available theatres
     @GetMapping
     public List<Theatre> getAllTheatre() {
         return theatreService.getAllTheatre();
     }
 
+    // get theatre by its id
     @GetMapping("/{theatreId}")
     public Theatre getTheatreById(@PathVariable UUID theatreId) {
         return theatreService.getTheatreById(theatreId);
     }
 
+    // Update theeatre
     @PutMapping
     public Theatre updateTheatre(@RequestBody Theatre theatre) {
         return theatreService.updateTheatre(theatre);
     }
 
+    // Delete a theatre
     @DeleteMapping
     public void deleteTheatre(@PathVariable UUID theatreId) {
         theatreService.deleteTheatre(theatreId);

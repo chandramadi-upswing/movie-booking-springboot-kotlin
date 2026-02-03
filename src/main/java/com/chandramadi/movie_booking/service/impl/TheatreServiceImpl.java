@@ -5,10 +5,12 @@ import com.chandramadi.movie_booking.exception.ResourceNotFoundException;
 import com.chandramadi.movie_booking.model.Theatre;
 import com.chandramadi.movie_booking.repository.TheatreRepository;
 import com.chandramadi.movie_booking.service.TheatreService;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.util.UUID;
 
+@Service
 public class TheatreServiceImpl implements TheatreService {
 
     private TheatreRepository theatreRepository;

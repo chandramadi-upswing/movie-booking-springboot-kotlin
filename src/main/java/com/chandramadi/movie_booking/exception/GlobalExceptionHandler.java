@@ -34,4 +34,16 @@ public class GlobalExceptionHandler {
         );
     }
 
+    @ExceptionHandler(SeatAlreadyExistsException.class)
+    public ResponseEntity<ErrorResponse> handleSeatBooked(SeatAlreadyExistsException exception) {
+        return new ResponseEntity<>(
+                new ErrorResponse(
+                        exception.getMessage(),
+                        LocalDateTime.now(),
+                        HttpStatus.FOUND.toString()
+                ),
+                HttpStatus.FOUND
+                );
+    }
+
 }

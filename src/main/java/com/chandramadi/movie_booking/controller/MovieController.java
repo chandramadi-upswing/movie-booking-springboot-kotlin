@@ -17,21 +17,25 @@ public class MovieController {
         this.movieService = movieService;
     }
 
+    // Create a movie
     @PostMapping
     public Movie createMovie(@RequestBody Movie movie) {
         return movieService.createMovie(movie);
     }
 
+    // Get movie by movieId
     @GetMapping("/{movieId}")
     public Movie getMovieById(@PathVariable UUID movieId) {
         return movieService.getMovieById(movieId);
     }
 
+    // Get all movies
     @GetMapping
     public List<Movie> getAllMovie() {
         return movieService.getAllMovies();
     }
 
+    // Delete a movie by movie id
     @DeleteMapping("/{movieId}")
     public void deleteMovie(@PathVariable UUID movieId) {
         movieService.deleteMovie(movieId);
