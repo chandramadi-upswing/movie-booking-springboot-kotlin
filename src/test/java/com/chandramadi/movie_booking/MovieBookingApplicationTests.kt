@@ -1,0 +1,13 @@
+package com.chandramadi.movie_booking;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class MovieBookingApplicationTests {
+
+	@Test
+	fun contextLoads() {
+	}
+
+}
